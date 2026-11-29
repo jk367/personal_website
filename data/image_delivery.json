@@ -125,6 +125,90 @@
     ],
     "width": 1206
   },
+  "/images/events/stop1/2026-09-26-stop1.webp": {
+    "height": 2071,
+    "variants": [
+      {
+        "avif_url": "/images/optimized/3bd3c2fe6a1de9dc22c6-480.avif",
+        "height": 621,
+        "url": "/images/optimized/a30bf7076e2a9e3a4386-480.webp",
+        "width": 480
+      },
+      {
+        "avif_url": "/images/optimized/3ccab6f5f91d23b507e8-800.avif",
+        "height": 1036,
+        "url": "/images/optimized/08dc72eb0d3de8f9fd96-800.webp",
+        "width": 800
+      },
+      {
+        "avif_url": "/images/optimized/8ddee2bd181c2a986efc-1200.avif",
+        "height": 1553,
+        "url": "/images/optimized/d1b629cc5589450535d3-1200.webp",
+        "width": 1200
+      },
+      {
+        "avif_url": "/images/optimized/61c0d3884d7e12b206ae-1600.avif",
+        "height": 2071,
+        "url": "/images/optimized/4632986dd03dd8aeefdb-1600.webp",
+        "width": 1600
+      }
+    ],
+    "width": 1600
+  },
+  "/images/events/stop1/2026-10-21-chess-irl-stop1.webp": {
+    "height": 1500,
+    "variants": [
+      {
+        "avif_url": "/images/optimized/a8c4debec60c8575eda8-480.avif",
+        "height": 597,
+        "url": "/images/optimized/c78ae1adf549e201883c-480.webp",
+        "width": 480
+      },
+      {
+        "avif_url": "/images/optimized/66203abb76b2a5748598-800.avif",
+        "height": 995,
+        "url": "/images/optimized/f2cb04ef4b4e31286833-800.webp",
+        "width": 800
+      },
+      {
+        "avif_url": "/images/optimized/bc9c2ef4c8a43848ba03-1200.avif",
+        "height": 1493,
+        "url": "/images/optimized/9c77d798bf557d7a0676-1200.webp",
+        "width": 1200
+      },
+      {
+        "avif_url": "/images/optimized/08c8b6cb9df32b00cac2-1206.avif",
+        "height": 1500,
+        "url": "/images/optimized/99eaa0388530a22f9e1b-1206.webp",
+        "width": 1206
+      }
+    ],
+    "width": 1206
+  },
+  "/images/events/stop1/2026-11-21-stop1-two-years.webp": {
+    "height": 1280,
+    "variants": [
+      {
+        "avif_url": "/images/optimized/bc52f5b2071360074815-480.avif",
+        "height": 600,
+        "url": "/images/optimized/75601eff58a27ec1d619-480.webp",
+        "width": 480
+      },
+      {
+        "avif_url": "/images/optimized/ebd4c7db3c8a649cba90-800.avif",
+        "height": 1000,
+        "url": "/images/optimized/bedd2a01cf9d6ad44529-800.webp",
+        "width": 800
+      },
+      {
+        "avif_url": "/images/optimized/f27fbabd148f63774762-1024.avif",
+        "height": 1280,
+        "url": "/images/optimized/710d500897b3afad2e09-1024.webp",
+        "width": 1024
+      }
+    ],
+    "width": 1024
+  },
   "https://imagedelivery.net/AdXrFVpOozxXjKClzp0UEQ/01fad1e5-d788-4a66-e5af-14ddb9935400/full": {
     "height": 933,
     "variants": [

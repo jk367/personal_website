@@ -2,10 +2,25 @@
 # shortcode handles ordering, so position in this file doesn't matter.
 #
 # To add a new poster:
-#   1. Add either a Cloudflare Images UUID or local 480px/800px image paths
-#   2. Keep the original local image for social previews
-#   3. Add the event page URL and accessible alt text
-#   4. Commit + push
+#   1. Add the original local image or a Cloudflare Images UUID
+#   2. Create its event page with the poster source and accessible alt text
+#   3. Prepare responsive images and commit the manifest with its variants
+#   4. Add the event page URL below, then build and validate before publishing
+
+- date: 2026-11-21
+  image: /images/events/stop1/2026-11-21-stop1-two-years.webp
+  alt: Stop1 two-year anniversary poster for November 21, 2026, with a large red 2 over a photograph of sparks
+  url: /events/stop1/2026-11-21/
+
+- date: 2026-10-21
+  image: /images/events/stop1/2026-10-21-chess-irl-stop1.webp
+  alt: chess.irl and Stop1 poster for October 21, 2026, with a red chess knight and ornate lettering
+  url: /events/stop1/2026-10-21/
+
+- date: 2026-09-26
+  image: /images/events/stop1/2026-09-26-stop1.webp
+  alt: Stop1 poster for September 26, 2026, with red typography over a photograph of the sea
+  url: /events/stop1/2026-09-26/
 
 - date: 2026-06-20
   image: /images/events/stop1/2026-06-20-stop1-pride.webp
