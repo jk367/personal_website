@@ -10,6 +10,8 @@ The GitHub Actions validation workflow pins Hugo 0.168.0 and verifies the SHA-25
 
 Cloudflare Pages builds independently of GitHub Actions. Keep `HUGO_VERSION` set to `0.168.0` in both the Production and Preview environments under the Pages project's settings. Changing the workflow alone does not update Pages. Verify the version in each deployment's build log after changing these settings, and rebuild production only after validation and preview checks pass.
 
+The About page explicitly sets `type: about` so that both older and current Hugo versions select `layouts/about/single.html`. Older Hugo versions do not resolve this root page by its filename; without the type, they can skip generating it while an old tracked `public/about/index.html` remains in the publish directory. Verify the live About page after deployment as well as the clean validation build.
+
 Hugo 0.168.0 includes security fixes for theme/module sandboxing and HTML/JavaScript escaping. Continue to review any new third-party themes, modules, or build scripts before running them with access to credentials or private files.
 
 ## Source of truth
