@@ -1,7 +1,7 @@
 ---
 title: "Music"
 date: 2024-07-30T11:23:36+02:00
-lastmod: 2026-09-08
+lastmod: 2026-11-29
 soundcloud:
   artist_url: "https://soundcloud.com/kettle9999"
   mixes_url: "https://soundcloud.com/kettle9999/sets/j-m-kettle-mixes"
@@ -11,9 +11,9 @@ soundcloud:
 draft: false
 ---
 
-I make electronic music under the name Kettle. I've been making music since 2016, mostly electronic but sometimes venture into other genres. I try not to box myself into one genre but play music with a constant emotional throughline.
+I make electronic music under the name Kettle. I’ve been making music since 2016, mostly electronic but sometimes in other genres.
 
-I've played at Hellphone, Trans Pecos, The Stranger, Wiggle Room, Leftbank (Tbilisi), and Pluto's Records (Tbilisi).
+I’ve played at Hellphone, Honey’s, Trans Pecos, Open Air Club, The Stranger, Wiggle Room, Leftbank (Tbilisi), Public, Pluto’s Records (Tbilisi), The Lot Radio, and Newtown Radio.
 
 ## Mixes
 {{< soundcloud kind="mixes" >}}

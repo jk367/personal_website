@@ -1,6 +1,6 @@
 ---
 title: "About"
-lastmod: 2026-09-08
+lastmod: 2026-11-29
 # Optional structured sections supported by layouts/about/single.html:
 # intro: ""
 # current: []
@@ -9,9 +9,7 @@ lastmod: 2026-09-08
 # resume_url: ""
 ---
 
-I am a New York City-based multidisciplinary creative and event producer. I write, take photos, and produce and DJ electronic music. I also throw an electronic music event called Stop1 based in Brooklyn.
-
-All of my pursuits center around learning, documenting, and affecting how people exist in the world. I produce events chiefly with an understanding of how humans respond to spaces, stimuli, and social scenes. My photography focuses on capturing moments and the inner life of my subjects, and I produce music and DJ with the purpose of fostering connection with people on the dance floor.
+I’m a writer, photographer, and DJ based in New York City. For two years, I threw the party series Stop1. I’m now throwing the party series F.A.R.
 
 ## Bio <button type="button" class="sectionToggle" data-section="bio" aria-controls="bioSection" aria-expanded="false">Expand bio</button>
 
@@ -148,7 +146,6 @@ If you want to get in touch, you can email me at contact@jmkettle.com
         padding: 1px 5px;
         font-family: Garamond, serif;
         font-size: 16px;
-        transition: background-color 0.3s ease, color 0.3s ease;
         cursor: pointer;
         margin: 0 2px 5px 2px;
     }
@@ -190,7 +187,6 @@ If you want to get in touch, you can email me at contact@jmkettle.com
     #linksSection a {
         color: black;
         text-decoration: none;
-        transition: border-bottom 0.3s ease;
     }
 
     #linksSection a:hover {
