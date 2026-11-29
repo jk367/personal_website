@@ -16,7 +16,7 @@
         {{ partial "event-poster-grid.html" (dict "site" .Site "showDates" true "class" "event-poster-grid--archive") }}
     {{ else }}
         <section class="event-series">
-            <h2><a href="/events/stop1/" class="section-title">stop1</a></h2>
+            <h2><a href="/events/stop1/" class="section-title">{{ with .Site.GetPage "/events/stop1" }}{{ .Title }}{{ end }}</a></h2>
             {{ partial "event-poster-grid.html" (dict "site" .Site "limit" 3 "showDates" false "class" "event-poster-grid--featured") }}
         </section>
     {{ end }}

@@ -2,6 +2,8 @@
 
 This is a Hugo site with vanilla JavaScript and shared CSS in `assets/css/site.css`, inlined by the base template. The current build is tested with Hugo 0.168.0. Preserve the existing typography, page structure, and photographs.
 
+Keep the site simple, lightweight, and free of authored animation. Do not add hover zoom, CSS transitions, smooth scrolling, or scroll snapping. Links, focus indicators, and disclosure controls should respond immediately. Keep the publishing name exactly `J.M. Kettle`.
+
 ## Hugo version and deployment
 
 The GitHub Actions validation workflow pins Hugo 0.168.0 and verifies the SHA-256 checksum of the official extended Linux archive before installation. Update the version and checksum together.
@@ -56,7 +58,7 @@ The writing template adds stable `#haiku-YYYY-MM-DD` anchors to date headings wi
 
 ## Music and About
 
-Playlist URLs and IDs live in the `soundcloud` front matter of `content/music/_index.md`. The SoundCloud shortcode reads them; do not duplicate URLs in embed markup. Keep a direct playlist link independent of each iframe. Autoplay is disabled. Without JavaScript, visitors can use the listening links; About disclosures reveal their existing content.
+Playlist URLs and IDs live in the `soundcloud` front matter of `content/music/_index.md`. The SoundCloud shortcode reads them; do not duplicate URLs in embed markup. The normal page shows the players without extra listening links beneath them. Keep listening links inside `noscript` as a fallback when JavaScript is disabled. Autoplay is disabled. Without JavaScript, About disclosures reveal their existing content.
 
 ## Metadata and missing pages
 

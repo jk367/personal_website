@@ -1,12 +1,11 @@
 ---
 title: ""
 date: 2024-07-30T11:23:36+02:00
-headline: "I’m an event producer and multidisciplinary creative based in New York City."
+lastmod: 2026-11-29
+headline: "I’m a writer, photographer, and DJ based in New York City."
 draft: false
 ---
 
 I throw events, take portraits, produce and play electronic music, and write.
 
-I’m behind the party and mix series Stop1, a warm and inclusive dance party in Brooklyn. I lead bookings, creative direction, and operations.
-
-Right now, I’m interested in creating communities, taking portraits, and throwing events.
+For two years, I threw the party series Stop1. I’m now throwing the party series F.A.R.
