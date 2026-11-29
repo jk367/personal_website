@@ -1,5 +1,6 @@
 ---
 title: "About"
+type: "about"
 lastmod: 2026-11-29
 # Optional structured sections supported by layouts/about/single.html:
 # intro: ""
