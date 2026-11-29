@@ -1,10 +1,18 @@
 ---
 title: "Daily Haiku "
 date: 2025-05-25T11:23:36+02:00
-lastmod: 2026-11-27
+lastmod: 2026-11-28
 writing_categories: ["poetry"]
 draft: false
 ---
+
+**November 28, 2026**
+
+Coffee in the park
+
+Then the first round is on me
+
+Now my stomach hurts
 
 **November 27, 2026**
 
