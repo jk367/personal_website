@@ -1,10 +1,18 @@
 ---
 title: "Daily Haiku "
 date: 2025-05-25T11:23:36+02:00
-lastmod: 2026-11-28
+lastmod: 2026-11-29
 writing_categories: ["poetry"]
 draft: false
 ---
+
+**November 29, 2026**
+
+Schönheit und Schrecken
+
+Already year has gone by
+
+Then mom made chicken
 
 **November 28, 2026**
 
