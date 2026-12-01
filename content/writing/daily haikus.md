@@ -1,10 +1,18 @@
 ---
 title: "Daily Haiku "
 date: 2025-05-25T11:23:36+02:00
-lastmod: 2026-11-29
+lastmod: 2026-11-30
 writing_categories: ["poetry"]
 draft: false
 ---
+
+**November 30, 2026**
+
+Burnt coffee old milk
+
+Chicken over rice white sauce
+
+An evening alone
 
 **November 29, 2026**
 
