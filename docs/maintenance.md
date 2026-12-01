@@ -2,7 +2,7 @@
 
 This is a Hugo site with vanilla JavaScript and shared CSS in `assets/css/site.css`, inlined by the base template. The current build is tested with Hugo 0.168.0. Preserve the existing typography, page structure, and photographs.
 
-Keep the site simple and lightweight. Preserve the existing subtle photo/poster hover zoom, short control transitions, smooth scrolling, and mobile poster snapping; the user preferred their original feel after trying their removal. Keep the existing reduced-motion override. Keep the publishing name exactly `J.M. Kettle`.
+Keep the site simple and lightweight, with minimal motion. Photos and posters stay still on hover, anchor scrolling is immediate, and mobile poster rows scroll freely without snapping. Use only 100ms color, background-color, or border-color transitions for controls; avoid `transition: all`. Disable these transitions for visitors who prefer reduced motion, including on the standalone workout page. Keep the publishing name exactly `J.M. Kettle`.
 
 ## Hugo version and deployment
 

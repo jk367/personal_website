@@ -147,7 +147,7 @@ If you want to get in touch, you can email me at contact@jmkettle.com
         padding: 1px 5px;
         font-family: Garamond, serif;
         font-size: 16px;
-        transition: background-color 0.3s ease, color 0.3s ease;
+        transition: background-color 100ms ease-out, color 100ms ease-out;
         cursor: pointer;
         margin: 0 2px 5px 2px;
     }
@@ -189,7 +189,6 @@ If you want to get in touch, you can email me at contact@jmkettle.com
     #linksSection a {
         color: black;
         text-decoration: none;
-        transition: border-bottom 0.3s ease;
     }
 
     #linksSection a:hover {
