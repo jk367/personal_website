@@ -12,7 +12,7 @@ Drove to New Jersey
 
 The air was hot for December
 
-An evening alone
+Made butter chicken
 
 **December 4, 2026**
 
