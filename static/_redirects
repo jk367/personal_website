@@ -3,3 +3,7 @@
 /projects/stop1/ /events/stop1/ 301
 /projects/music /music/ 301
 /projects/music/ /music/ 301
+
+# Guest song request form
+/requests https://kettle-request-line.apt-bee-6065.chatgpt.site/ 302
+/requests/ https://kettle-request-line.apt-bee-6065.chatgpt.site/ 302
