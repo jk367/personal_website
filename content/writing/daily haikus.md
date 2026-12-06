@@ -1,10 +1,18 @@
 ---
 title: "Daily Haiku "
 date: 2025-05-25T11:23:36+02:00
-lastmod: 2026-12-03
+lastmod: 2026-12-04
 writing_categories: ["poetry"]
 draft: false
 ---
+
+**December 4, 2026**
+
+Woke up hung over
+
+Party then party party
+
+Just too much party
 
 **December 3, 2026**
 
