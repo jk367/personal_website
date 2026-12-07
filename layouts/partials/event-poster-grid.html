@@ -3,6 +3,9 @@
 {{- $showDates := .showDates | default false -}}
 {{- $class := .class | default "" -}}
 {{- $posters := sort $site.Data.posters "date" "desc" -}}
+{{- if .featured -}}
+    {{- $posters = where $posters "featured" true -}}
+{{- end -}}
 {{- if gt $limit 0 -}}
     {{- $posters = first $limit $posters -}}
 {{- end -}}

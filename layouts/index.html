@@ -39,7 +39,7 @@
 
 <section class="featured-section homepage-events">
     <h2><a href="/events/" class="section-title">Events</a></h2>
-    {{ partial "event-poster-grid.html" (dict "site" .Site "limit" 3 "showDates" false "class" "event-poster-grid--featured") }}
+    {{ partial "event-poster-grid.html" (dict "site" .Site "limit" 3 "featured" true "showDates" false "class" "event-poster-grid--featured") }}
 </section>
 
 {{ partial "home-haiku.html" . }}
