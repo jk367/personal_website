@@ -1,10 +1,18 @@
 ---
 title: "Daily Haiku "
 date: 2025-05-25T11:23:36+02:00
-lastmod: 2026-12-05
+lastmod: 2026-12-06
 writing_categories: ["poetry"]
 draft: false
 ---
+
+**December 6, 2026**
+
+Old friends and coffee
+
+I decided to stay home
+
+Chicken with a friend
 
 **December 5, 2026**
 
