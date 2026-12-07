@@ -7,3 +7,7 @@
 # Guest song request form
 /requests https://kettle-request-line.apt-bee-6065.chatgpt.site/ 302
 /requests/ https://kettle-request-line.apt-bee-6065.chatgpt.site/ 302
+
+# Portrait session inquiries
+/portraits/inquire https://kettle-portraits.apt-bee-6065.chatgpt.site/ 302
+/portraits/inquire/ https://kettle-portraits.apt-bee-6065.chatgpt.site/ 302
