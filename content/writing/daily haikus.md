@@ -1,10 +1,18 @@
 ---
 title: "Daily Haiku "
 date: 2025-05-25T11:23:36+02:00
-lastmod: 2026-12-07
+lastmod: 2026-12-08
 writing_categories: ["poetry"]
 draft: false
 ---
+
+**December 8, 2026**
+
+Clogged nose in cold bed
+
+The sky seems more gray today
+
+The sun set early
 
 **December 7, 2026**
 
