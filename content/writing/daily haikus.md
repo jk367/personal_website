@@ -1,10 +1,18 @@
 ---
 title: "Daily Haiku "
 date: 2025-05-25T11:23:36+02:00
-lastmod: 2026-12-08
+lastmod: 2026-12-09
 writing_categories: ["poetry"]
 draft: false
 ---
+
+**December 9, 2026**
+
+A subway uptown
+
+Then mom made guacamole
+
+Yuan says goodbye
 
 **December 8, 2026**
 
