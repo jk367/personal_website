@@ -6089,31 +6089,31 @@
     ],
     "width": 2000
   },
-  "https://photos.jmkettle.com/portraits/ruby/01.webp": {
+  "https://photos.jmkettle.com/portraits/ruby/04.webp": {
     "height": 1280,
     "variants": [
       {
-        "avif_url": "/images/optimized/79c84317a8622996ff00-480.avif",
+        "avif_url": "/images/optimized/9e82f4e5695ead9e7248-480.avif",
         "height": 320,
-        "url": "/images/optimized/a5322b49614e2624c848-480.webp",
+        "url": "/images/optimized/8b521c26fe966b91219e-480.webp",
         "width": 480
       },
       {
-        "avif_url": "/images/optimized/d7a0443dc67af4d7550c-800.avif",
+        "avif_url": "/images/optimized/3b2fc3298f850585f120-800.avif",
         "height": 533,
-        "url": "/images/optimized/301646726e7fe2ee9e2f-800.webp",
+        "url": "/images/optimized/c2034a2974b288fcb191-800.webp",
         "width": 800
       },
       {
-        "avif_url": "/images/optimized/cea7a0cc5da2b4a5c165-1200.avif",
+        "avif_url": "/images/optimized/66767b5909e422298797-1200.avif",
         "height": 800,
-        "url": "/images/optimized/9112b91c99bd367d5f71-1200.webp",
+        "url": "/images/optimized/da4dd82fd9042b554db0-1200.webp",
         "width": 1200
       },
       {
-        "avif_url": "/images/optimized/4f41889cf2ad436fc5ae-1600.avif",
+        "avif_url": "/images/optimized/d0d89867031058488d37-1600.avif",
         "height": 1067,
-        "url": "/images/optimized/05cc694ffe1df9de179b-1600.webp",
+        "url": "/images/optimized/a87c5c804db10f17ce02-1600.webp",
         "width": 1600
       }
     ],
