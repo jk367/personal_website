@@ -1271,6 +1271,36 @@
     ],
     "width": 1400
   },
+  "https://imagedelivery.net/AdXrFVpOozxXjKClzp0UEQ/3014c7ae-c9ec-43ef-3e51-dc03182eef00/full": {
+    "height": 933,
+    "variants": [
+      {
+        "avif_url": "/images/optimized/6e1e3ee108b3a39a1897-480.avif",
+        "height": 320,
+        "url": "/images/optimized/fbd9c935b6fa2d3596a6-480.webp",
+        "width": 480
+      },
+      {
+        "avif_url": "/images/optimized/e45443826d4518920d8b-800.avif",
+        "height": 533,
+        "url": "/images/optimized/4d5c6f16ff954d1e3825-800.webp",
+        "width": 800
+      },
+      {
+        "avif_url": "/images/optimized/1b0c4116691c200b22e0-1200.avif",
+        "height": 800,
+        "url": "/images/optimized/5fe2e8fb4b41005d3009-1200.webp",
+        "width": 1200
+      },
+      {
+        "avif_url": "/images/optimized/967003640319c1ef9608-1400.avif",
+        "height": 933,
+        "url": "/images/optimized/09b8e68dc3386c996f85-1400.webp",
+        "width": 1400
+      }
+    ],
+    "width": 1400
+  },
   "https://imagedelivery.net/AdXrFVpOozxXjKClzp0UEQ/30e49ea5-3b96-4b64-9892-4b0b040c9100/full": {
     "height": 933,
     "variants": [
@@ -1416,6 +1446,36 @@
         "avif_url": "/images/optimized/a317dd4b9764594ee282-1400.avif",
         "height": 933,
         "url": "/images/optimized/4de8ece45c1f01eff5e6-1400.webp",
+        "width": 1400
+      }
+    ],
+    "width": 1400
+  },
+  "https://imagedelivery.net/AdXrFVpOozxXjKClzp0UEQ/3b58b559-e944-4756-fca9-347e60e89900/full": {
+    "height": 933,
+    "variants": [
+      {
+        "avif_url": "/images/optimized/171f3c2864f1f6fd32aa-480.avif",
+        "height": 320,
+        "url": "/images/optimized/2e3f4a7c8f0908b9e5bd-480.webp",
+        "width": 480
+      },
+      {
+        "avif_url": "/images/optimized/8663cddcce73942fd101-800.avif",
+        "height": 533,
+        "url": "/images/optimized/0a1f50773847624bb65b-800.webp",
+        "width": 800
+      },
+      {
+        "avif_url": "/images/optimized/da0cebd59a322f4bc341-1200.avif",
+        "height": 800,
+        "url": "/images/optimized/8a7ce4e5b0ce32f474a9-1200.webp",
+        "width": 1200
+      },
+      {
+        "avif_url": "/images/optimized/4f976ea3e71ee8eb0b58-1400.avif",
+        "height": 933,
+        "url": "/images/optimized/a129308086befff8613f-1400.webp",
         "width": 1400
       }
     ],
@@ -2340,6 +2400,36 @@
         "avif_url": "/images/optimized/bad69c7874df5fe3fd53-1400.avif",
         "height": 933,
         "url": "/images/optimized/98501f34776717bd3bd5-1400.webp",
+        "width": 1400
+      }
+    ],
+    "width": 1400
+  },
+  "https://imagedelivery.net/AdXrFVpOozxXjKClzp0UEQ/6c8c4608-9e2d-4e74-59fa-17eea2e8eb00/full": {
+    "height": 933,
+    "variants": [
+      {
+        "avif_url": "/images/optimized/448a9223be7efe725395-480.avif",
+        "height": 320,
+        "url": "/images/optimized/04512e57cdd84ae41ab5-480.webp",
+        "width": 480
+      },
+      {
+        "avif_url": "/images/optimized/6bdc6c2a8f8eb0159a06-800.avif",
+        "height": 533,
+        "url": "/images/optimized/3d95e63d4e0c05865ccc-800.webp",
+        "width": 800
+      },
+      {
+        "avif_url": "/images/optimized/cfeb8612733d9492b9d1-1200.avif",
+        "height": 800,
+        "url": "/images/optimized/0fbf40ab5b25d3db6520-1200.webp",
+        "width": 1200
+      },
+      {
+        "avif_url": "/images/optimized/251507b0dee21fd13a59-1400.avif",
+        "height": 933,
+        "url": "/images/optimized/71b5e31cb49c7207df5a-1400.webp",
         "width": 1400
       }
     ],
@@ -3383,6 +3473,36 @@
     ],
     "width": 1400
   },
+  "https://imagedelivery.net/AdXrFVpOozxXjKClzp0UEQ/9a085e14-c601-458f-e9d4-528493def400/full": {
+    "height": 933,
+    "variants": [
+      {
+        "avif_url": "/images/optimized/29edd0c1680daea9cda8-480.avif",
+        "height": 320,
+        "url": "/images/optimized/9bb439b52674650b666f-480.webp",
+        "width": 480
+      },
+      {
+        "avif_url": "/images/optimized/1620aef4a499f62a83b1-800.avif",
+        "height": 533,
+        "url": "/images/optimized/404a5e83031b35a52bb2-800.webp",
+        "width": 800
+      },
+      {
+        "avif_url": "/images/optimized/4ee0d4e319c28035f5fe-1200.avif",
+        "height": 800,
+        "url": "/images/optimized/96c64f7977a152179b43-1200.webp",
+        "width": 1200
+      },
+      {
+        "avif_url": "/images/optimized/c815dfa3a048092ae5c8-1400.avif",
+        "height": 933,
+        "url": "/images/optimized/df559b480f8449612072-1400.webp",
+        "width": 1400
+      }
+    ],
+    "width": 1400
+  },
   "https://imagedelivery.net/AdXrFVpOozxXjKClzp0UEQ/9b564127-a560-4843-d9d1-f67c942a5500/full": {
     "height": 1400,
     "variants": [
@@ -3432,6 +3552,36 @@
         "avif_url": "/images/optimized/4c7d232d5325e02cbc4f-1400.avif",
         "height": 933,
         "url": "/images/optimized/be4ad96d054dc54700ae-1400.webp",
+        "width": 1400
+      }
+    ],
+    "width": 1400
+  },
+  "https://imagedelivery.net/AdXrFVpOozxXjKClzp0UEQ/9ce2a5e6-876c-4cf1-7305-fa65472c1800/full": {
+    "height": 933,
+    "variants": [
+      {
+        "avif_url": "/images/optimized/14ad96d508cffde74cf3-480.avif",
+        "height": 320,
+        "url": "/images/optimized/b15bbcb66e92bc78d28e-480.webp",
+        "width": 480
+      },
+      {
+        "avif_url": "/images/optimized/231a23a562fe37cbd42c-800.avif",
+        "height": 533,
+        "url": "/images/optimized/e475e6fb9a966a77127f-800.webp",
+        "width": 800
+      },
+      {
+        "avif_url": "/images/optimized/0ca6279a8b1cd34ba632-1200.avif",
+        "height": 800,
+        "url": "/images/optimized/d767aeb6637efc5778f0-1200.webp",
+        "width": 1200
+      },
+      {
+        "avif_url": "/images/optimized/f12e7d9f50d64d699843-1400.avif",
+        "height": 933,
+        "url": "/images/optimized/e8c7806ddb0b2c845b16-1400.webp",
         "width": 1400
       }
     ],
@@ -5574,6 +5724,36 @@
         "avif_url": "/images/optimized/3fd79df5e5b5e43e72d7-1600.avif",
         "height": 1067,
         "url": "/images/optimized/56d846cac5f83a9d6313-1600.webp",
+        "width": 1600
+      }
+    ],
+    "width": 1920
+  },
+  "https://photos.jmkettle.com/portraits/deepak/01.webp": {
+    "height": 1280,
+    "variants": [
+      {
+        "avif_url": "/images/optimized/040a2562f6e5bbfebf38-480.avif",
+        "height": 320,
+        "url": "/images/optimized/c8698d95df97a10f4195-480.webp",
+        "width": 480
+      },
+      {
+        "avif_url": "/images/optimized/5b7ab67f02607b13d87e-800.avif",
+        "height": 533,
+        "url": "/images/optimized/e1061fd477399ce26064-800.webp",
+        "width": 800
+      },
+      {
+        "avif_url": "/images/optimized/8bfb4830c79c52721045-1200.avif",
+        "height": 800,
+        "url": "/images/optimized/3483dc5395deae2f7f4c-1200.webp",
+        "width": 1200
+      },
+      {
+        "avif_url": "/images/optimized/f08e962d5505d2b17084-1600.avif",
+        "height": 1067,
+        "url": "/images/optimized/607e3a6f3868fffe6e8f-1600.webp",
         "width": 1600
       }
     ],
