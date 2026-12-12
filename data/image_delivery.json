@@ -1133,6 +1133,30 @@
     ],
     "width": 1400
   },
+  "https://imagedelivery.net/AdXrFVpOozxXjKClzp0UEQ/246367b0-217f-48b2-b8d2-6070bf3ff600/full": {
+    "height": 1400,
+    "variants": [
+      {
+        "avif_url": "/images/optimized/4594b43bb297bb3a8403-480.avif",
+        "height": 720,
+        "url": "/images/optimized/bb6646d275eba8d948c4-480.webp",
+        "width": 480
+      },
+      {
+        "avif_url": "/images/optimized/3472cacb477d4e7cfe34-800.avif",
+        "height": 1200,
+        "url": "/images/optimized/d6268d18a97634b57ade-800.webp",
+        "width": 800
+      },
+      {
+        "avif_url": "/images/optimized/a917350501d5c0eaaefe-933.avif",
+        "height": 1400,
+        "url": "/images/optimized/611fae1806a845d500ae-933.webp",
+        "width": 933
+      }
+    ],
+    "width": 933
+  },
   "https://imagedelivery.net/AdXrFVpOozxXjKClzp0UEQ/28d40634-c5da-41ea-660a-9e49fce04d00/full": {
     "height": 933,
     "variants": [
@@ -2520,6 +2544,36 @@
         "avif_url": "/images/optimized/ba3864abaa72795c3b5f-1400.avif",
         "height": 1400,
         "url": "/images/optimized/93856f8e07e9411e334b-1400.webp",
+        "width": 1400
+      }
+    ],
+    "width": 1400
+  },
+  "https://imagedelivery.net/AdXrFVpOozxXjKClzp0UEQ/6d42e4a3-c2d4-46ba-4eeb-999f691dfc00/full": {
+    "height": 933,
+    "variants": [
+      {
+        "avif_url": "/images/optimized/12ce45a49bcb18161f57-480.avif",
+        "height": 320,
+        "url": "/images/optimized/c184d32d0e947df21301-480.webp",
+        "width": 480
+      },
+      {
+        "avif_url": "/images/optimized/58b912fcae265144f268-800.avif",
+        "height": 533,
+        "url": "/images/optimized/4b827f153caedfd380cc-800.webp",
+        "width": 800
+      },
+      {
+        "avif_url": "/images/optimized/632cb99459314acb7356-1200.avif",
+        "height": 800,
+        "url": "/images/optimized/8c6908ce89f51ca4530a-1200.webp",
+        "width": 1200
+      },
+      {
+        "avif_url": "/images/optimized/518347f9deff5829913c-1400.avif",
+        "height": 933,
+        "url": "/images/optimized/42c72b3de4a9d5044fde-1400.webp",
         "width": 1400
       }
     ],
@@ -4829,6 +4883,36 @@
     ],
     "width": 1400
   },
+  "https://imagedelivery.net/AdXrFVpOozxXjKClzp0UEQ/dcc1fa84-5590-40c0-04c4-77f226b45000/full": {
+    "height": 1400,
+    "variants": [
+      {
+        "avif_url": "/images/optimized/88c31832cd4656aa7c6f-480.avif",
+        "height": 480,
+        "url": "/images/optimized/00b980c6db41407358b2-480.webp",
+        "width": 480
+      },
+      {
+        "avif_url": "/images/optimized/29d424fbb8bdfe718dc5-800.avif",
+        "height": 800,
+        "url": "/images/optimized/5cb82889aa335569fdc4-800.webp",
+        "width": 800
+      },
+      {
+        "avif_url": "/images/optimized/c6f3a72741c56b057e49-1200.avif",
+        "height": 1200,
+        "url": "/images/optimized/be2b346c196c1b756c63-1200.webp",
+        "width": 1200
+      },
+      {
+        "avif_url": "/images/optimized/fb851ea50e60c096fc4e-1400.avif",
+        "height": 1400,
+        "url": "/images/optimized/e3cde193d90173893771-1400.webp",
+        "width": 1400
+      }
+    ],
+    "width": 1400
+  },
   "https://imagedelivery.net/AdXrFVpOozxXjKClzp0UEQ/de4e818f-44e4-4ce3-8a75-0bdfa0fb8400/full": {
     "height": 933,
     "variants": [
@@ -5112,6 +5196,36 @@
         "avif_url": "/images/optimized/dc61c9b4f218050be4a5-1400.avif",
         "height": 933,
         "url": "/images/optimized/1408d94b8a3dfcb9e242-1400.webp",
+        "width": 1400
+      }
+    ],
+    "width": 1400
+  },
+  "https://imagedelivery.net/AdXrFVpOozxXjKClzp0UEQ/e7ef512f-a3ae-4988-eae7-af68ea275800/full": {
+    "height": 933,
+    "variants": [
+      {
+        "avif_url": "/images/optimized/e4201b5f68d63c3b011b-480.avif",
+        "height": 320,
+        "url": "/images/optimized/7d226c97dbb2158e9948-480.webp",
+        "width": 480
+      },
+      {
+        "avif_url": "/images/optimized/f4dd0e1cf0c08e60150b-800.avif",
+        "height": 533,
+        "url": "/images/optimized/68d16fb115ef6bb300bc-800.webp",
+        "width": 800
+      },
+      {
+        "avif_url": "/images/optimized/3ab2aab9b22eec964ebf-1200.avif",
+        "height": 800,
+        "url": "/images/optimized/2d7cb383224649dbbc39-1200.webp",
+        "width": 1200
+      },
+      {
+        "avif_url": "/images/optimized/adddc2e8f859000df999-1400.avif",
+        "height": 933,
+        "url": "/images/optimized/0c17f98df5c6562a16d9-1400.webp",
         "width": 1400
       }
     ],
@@ -5579,6 +5693,36 @@
     ],
     "width": 1400
   },
+  "https://imagedelivery.net/AdXrFVpOozxXjKClzp0UEQ/f56a2c5e-02ac-40a9-b145-1c00a3273200/full": {
+    "height": 933,
+    "variants": [
+      {
+        "avif_url": "/images/optimized/afc6e45857a06b91cfe3-480.avif",
+        "height": 320,
+        "url": "/images/optimized/03218dae4b4e7ac6fe02-480.webp",
+        "width": 480
+      },
+      {
+        "avif_url": "/images/optimized/00a0331ab9590b46df3a-800.avif",
+        "height": 533,
+        "url": "/images/optimized/ab0435c1af1b8295315c-800.webp",
+        "width": 800
+      },
+      {
+        "avif_url": "/images/optimized/5db1830defc3c4d6079b-1200.avif",
+        "height": 800,
+        "url": "/images/optimized/59e945628f7e03550b29-1200.webp",
+        "width": 1200
+      },
+      {
+        "avif_url": "/images/optimized/bc7f493b84560c739f9d-1400.avif",
+        "height": 933,
+        "url": "/images/optimized/cd151de04c648e7f49bd-1400.webp",
+        "width": 1400
+      }
+    ],
+    "width": 1400
+  },
   "https://imagedelivery.net/AdXrFVpOozxXjKClzp0UEQ/f5cab21b-938b-4043-2d39-330f13b72c00/full": {
     "height": 933,
     "variants": [
@@ -5818,6 +5962,36 @@
       }
     ],
     "width": 2000
+  },
+  "https://photos.jmkettle.com/portraits/amelia/01.webp": {
+    "height": 1600,
+    "variants": [
+      {
+        "avif_url": "/images/optimized/25cf032a59d2e22d8e87-480.avif",
+        "height": 480,
+        "url": "/images/optimized/c772ca2c5019a2970ed0-480.webp",
+        "width": 480
+      },
+      {
+        "avif_url": "/images/optimized/f01c151c277f73673623-800.avif",
+        "height": 800,
+        "url": "/images/optimized/a817130f68204bb62e14-800.webp",
+        "width": 800
+      },
+      {
+        "avif_url": "/images/optimized/939ae247d83a97e5f8da-1200.avif",
+        "height": 1200,
+        "url": "/images/optimized/233253afcba305c72104-1200.webp",
+        "width": 1200
+      },
+      {
+        "avif_url": "/images/optimized/1035c393588ae5d93518-1600.avif",
+        "height": 1600,
+        "url": "/images/optimized/206b384865909d186a3e-1600.webp",
+        "width": 1600
+      }
+    ],
+    "width": 1600
   },
   "https://photos.jmkettle.com/portraits/charlie/01.webp": {
     "height": 1333,
