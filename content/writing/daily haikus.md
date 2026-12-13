@@ -1,10 +1,18 @@
 ---
 title: "Daily Haiku "
 date: 2025-05-25T11:23:36+02:00
-lastmod: 2026-12-11
+lastmod: 2026-12-12
 writing_categories: ["poetry"]
 draft: false
 ---
+
+**December 12, 2026**
+
+Sesame in teeth
+
+The crabs boil in the big pot
+
+Then receive a text
 
 **December 11, 2026**
 
