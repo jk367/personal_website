@@ -1,10 +1,18 @@
 ---
 title: "Daily Haiku "
 date: 2025-05-25T11:23:36+02:00
-lastmod: 2026-12-12
+lastmod: 2026-12-13
 writing_categories: ["poetry"]
 draft: false
 ---
+
+**December 13, 2026**
+
+Warm air between steps
+
+Baked squash and a picture book
+
+Take some photographs
 
 **December 12, 2026**
 
