@@ -1,10 +1,18 @@
 ---
 title: "Daily Haiku "
 date: 2025-05-25T11:23:36+02:00
-lastmod: 2026-12-13
+lastmod: 2026-12-14
 writing_categories: ["poetry"]
 draft: false
 ---
+
+**December 14, 2026**
+
+The same chicken rice
+
+Photos at a tiki bar
+
+Then in bed too late
 
 **December 13, 2026**
 
