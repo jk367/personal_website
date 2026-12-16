@@ -1,10 +1,18 @@
 ---
 title: "Daily Haiku "
 date: 2025-05-25T11:23:36+02:00
-lastmod: 2026-12-14
+lastmod: 2026-12-15
 writing_categories: ["poetry"]
 draft: false
 ---
+
+**December 15, 2026**
+
+Dreaming and dreaming
+
+Hiding under the covers
+
+Afraid to come out
 
 **December 14, 2026**
 
