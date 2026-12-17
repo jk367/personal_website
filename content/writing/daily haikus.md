@@ -1,10 +1,18 @@
 ---
 title: "Daily Haiku "
 date: 2025-05-25T11:23:36+02:00
-lastmod: 2026-12-15
+lastmod: 2026-12-16
 writing_categories: ["poetry"]
 draft: false
 ---
+
+**December 16, 2026**
+
+Sitting on the ground
+
+The clouds in the sky clear
+
+The sun hits my face
 
 **December 15, 2026**
 
