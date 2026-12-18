@@ -1,10 +1,18 @@
 ---
 title: "Daily Haiku "
 date: 2025-05-25T11:23:36+02:00
-lastmod: 2026-12-16
+lastmod: 2026-12-17
 writing_categories: ["poetry"]
 draft: false
 ---
+
+**December 17, 2026**
+
+Get up then sit down
+
+Try to listen to my heart
+
+But it is silent
 
 **December 16, 2026**
 
