@@ -1,10 +1,18 @@
 ---
 title: "Daily Haiku "
 date: 2025-05-25T11:23:36+02:00
-lastmod: 2026-12-17
+lastmod: 2026-12-18
 writing_categories: ["poetry"]
 draft: false
 ---
+
+**December 18, 2026**
+
+Cold air on my face
+
+My shoes worn, in the corner
+
+Finally can sleep
 
 **December 17, 2026**
 
