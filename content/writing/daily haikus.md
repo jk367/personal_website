@@ -1,10 +1,18 @@
 ---
 title: "Daily Haiku "
 date: 2025-05-25T11:23:36+02:00
-lastmod: 2026-12-18
+lastmod: 2026-12-19
 writing_categories: ["poetry"]
 draft: false
 ---
+
+**December 19, 2026**
+
+Spent the day in bed
+
+A very long Citi bike
+
+Sunrise on the bridge
 
 **December 18, 2026**
 
