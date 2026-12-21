@@ -1,10 +1,18 @@
 ---
 title: "Daily Haiku "
 date: 2025-05-25T11:23:36+02:00
-lastmod: 2026-12-19
+lastmod: 2026-12-20
 writing_categories: ["poetry"]
 draft: false
 ---
+
+**December 20, 2026**
+
+warm bagel with max
+
+drop of cream cheese stains my pants
+
+weekend is over
 
 **December 19, 2026**
 
