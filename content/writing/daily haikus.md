@@ -1,10 +1,18 @@
 ---
 title: "Daily Haiku "
 date: 2025-05-25T11:23:36+02:00
-lastmod: 2026-12-21
+lastmod: 2026-12-22
 writing_categories: ["poetry"]
 draft: false
 ---
+
+**December 22, 2026**
+
+One more year passes
+
+The next one seems to be dark
+
+Don’t have a flashlight
 
 **December 21, 2026**
 
