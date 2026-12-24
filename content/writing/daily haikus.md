@@ -1,10 +1,18 @@
 ---
 title: "Daily Haiku "
 date: 2025-05-25T11:23:36+02:00
-lastmod: 2026-12-22
+lastmod: 2026-12-23
 writing_categories: ["poetry"]
 draft: false
 ---
+
+**December 23, 2026**
+
+Bagel in the park
+
+Down to Florida we go
+
+The same as last year
 
 **December 22, 2026**
 
