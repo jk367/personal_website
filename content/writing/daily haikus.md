@@ -1,10 +1,18 @@
 ---
 title: "Daily Haiku "
 date: 2025-05-25T11:23:36+02:00
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 writing_categories: ["poetry"]
 draft: false
 ---
+
+**December 24, 2026**
+
+Popcorn in my lap
+
+The sweat dripping my neck
+
+Now my stomach hurts
 
 **December 23, 2026**
 
