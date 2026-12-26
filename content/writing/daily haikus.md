@@ -18,7 +18,7 @@ We were on our phones
 
 Popcorn in my lap
 
-The sweat dripping my neck
+The sweat dripping down my neck
 
 Now my stomach hurts
 
