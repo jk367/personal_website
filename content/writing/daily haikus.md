@@ -1,10 +1,18 @@
 ---
 title: "Daily Haiku "
 date: 2025-05-25T11:23:36+02:00
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 writing_categories: ["poetry"]
 draft: false
 ---
+
+**December 26, 2026**
+
+Sand gets in my shoe
+
+Nibble a chocolate orange
+
+We all watch tv
 
 **December 25, 2026**
 
