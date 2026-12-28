@@ -1,10 +1,26 @@
 ---
 title: "Daily Haiku "
 date: 2025-05-25T11:23:36+02:00
-lastmod: 2026-12-26
+lastmod: 2026-12-28
 writing_categories: ["poetry"]
 draft: false
 ---
+
+**December 28, 2026**
+
+Work up on the plane
+
+Lost the day to Instagram
+
+On a new airplane
+
+**December 27, 2026**
+
+Breakfast with parents
+
+Waiting at the gas station
+
+Get on a plane
 
 **December 26, 2026**
 
