@@ -1,10 +1,18 @@
 ---
 title: "Daily Haiku "
 date: 2025-05-25T11:23:36+02:00
-lastmod: 2026-12-28
+lastmod: 2026-12-29
 writing_categories: ["poetry"]
 draft: false
 ---
+
+**December 29, 2026**
+
+The old neighborhood
+
+Chicken and wine and more wine
+
+A toast to new friends
 
 **December 28, 2026**
 
