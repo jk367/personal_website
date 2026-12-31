@@ -1,10 +1,18 @@
 ---
 title: "Daily Haiku "
 date: 2025-05-25T11:23:36+02:00
-lastmod: 2026-12-29
+lastmod: 2026-12-30
 writing_categories: ["poetry"]
 draft: false
 ---
+
+**December 30, 2026**
+
+Pick up the pieces
+
+Of a dream that i have dropped
+
+Many years ago
 
 **December 29, 2026**
 
