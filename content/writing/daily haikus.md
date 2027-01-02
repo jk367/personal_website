@@ -1,10 +1,18 @@
 ---
 title: "Daily Haiku "
 date: 2025-05-25T11:23:36+02:00
-lastmod: 2026-12-31
+lastmod: 2027-01-01
 writing_categories: ["poetry"]
 draft: false
 ---
+
+**January 1, 2027**
+
+Gum and cigarettes
+
+Etched into the concrete floor
+
+Of a place once home
 
 **December 31, 2026**
 
